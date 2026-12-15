@@ -1,0 +1,38 @@
+@import "tailwindcss";
+*{
+    scrollbar-width: thin;
+}
+
+.collage-container{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-areas:
+        "tl tc tr"
+        "tl bc br";
+}
+
+.tl{
+    grid-area: tl;
+}
+
+.tc{
+    grid-area: tc;
+    
+}
+
+.tr{
+    grid-area: tr;
+    
+}
+
+
+.bc{
+    grid-area: bc;
+   
+}
+
+.br{
+    grid-area: br;
+   
+}
